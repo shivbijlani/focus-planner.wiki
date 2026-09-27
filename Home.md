@@ -62,7 +62,6 @@ generation pipeline (`scripts`). See [Architecture](Architecture) for how they c
 | [Domain-task-paper](Domain-task-paper) | Static journal-to-HTML publishing. |
 | [Domain-telegram-bridge](Domain-telegram-bridge) | The Telegram mirror: digest, live status, reply routing. |
 | [Prioritisation](Prioritisation) | How priority is expressed, changed, and turned into an ordered, gated, paced worklist. |
-| [Agent-ROB](Agent-ROB) | The portfolio-level human/agent workflow: triage, plan approval, merge-readiness, and close-readiness gates. |
 | [Behaviour](Behaviour) | Testable behavioural requirements, grouped by area. |
 | [Rebuilding](Rebuilding) | Build order for reconstructing the system from an empty directory. |
 | [Updating-the-Spec](Updating-the-Spec) | How this spec itself is generated, verified and published. |
